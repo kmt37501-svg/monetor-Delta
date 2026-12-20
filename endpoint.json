@@ -1,7 +1,6 @@
 {
-  "api": "https://phys-final-disco-quiet.trycloudflare.com",
+  "api": "",
   "version": 1,
-  "updated_at": 1797803337,
-  "updated_at_utc": "2026-12-20T21:48:57+00:00",
-  "status": "online"
+  "updated_at": 1797803947,
+  "status": "waiting_for_tunnel"
 }
