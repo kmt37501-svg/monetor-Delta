@@ -1,6 +1,7 @@
 {
-  "api": "",
+  "api": "https://mounted-beaver-saving-stage.trycloudflare.com",
   "version": 1,
-  "updated_at": 1797846862,
-  "status": "waiting_for_tunnel"
+  "updated_at": 1797846933,
+  "updated_at_utc": "2026-12-21T09:55:33+00:00",
+  "status": "online"
 }
